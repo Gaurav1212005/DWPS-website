@@ -36,16 +36,19 @@ export const About = () => {
             <div>
               <h2 className="text-4xl font-bold mb-6">Welcome to {schoolInfo.name}</h2>
               <p className="text-lg text-muted-foreground mb-4">
-                Established with a vision to provide world-class education, {schoolInfo.name} has been at the forefront of educational excellence for over two decades. We are a {schoolInfo.board}, committed to nurturing young minds and preparing them for the challenges of tomorrow.
+                Delhi World Public Schools are a renowned chain of schools under the aegis of the Delhi World Foundation - a Dipsites Pedagogy System initiated by Delhi Public School Alumni which includes luminaries like Salman Khurshid (Former External Affairs Minister, Government of India), Chintamani Rao (Former Vice Chairman, Times Broadcasting Company), and several other distinguished personalities.
               </p>
               <p className="text-lg text-muted-foreground mb-4">
-                Our institution stands on the pillars of academic excellence, character building, and holistic development. We believe that every child is unique and deserves personalized attention to unlock their full potential.
+                We are a {schoolInfo.board}, committed to nurturing young minds and preparing them for the challenges of tomorrow through experiential and progressive child-centered pedagogy.
+              </p>
+              <p className="text-lg text-muted-foreground mb-4">
+                Our 4-acre green campus features world-class infrastructure including a professional swimming pool, STEM AI & Robotics Lab, Sports Academy, air-conditioned smart classrooms, and comprehensive facilities for holistic development.
               </p>
               <p className="text-lg text-muted-foreground mb-6">
-                With state-of-the-art infrastructure, experienced faculty, and a progressive curriculum, we create an environment where students thrive academically, socially, and emotionally.
+                DWPS Kolkata aims to help children develop into confident individuals who are responsible, can make decisions, and interact well with others. We believe every child is unique and deserves personalized attention to unlock their full potential.
               </p>
               <Link to="/admissions">
-                <Button size="lg">Apply for Admission</Button>
+                <Button size="lg">Apply for Admission - 100% Scholarship Available</Button>
               </Link>
             </div>
             <div className="relative">
@@ -55,8 +58,8 @@ export const About = () => {
                 className="rounded-lg shadow-2xl w-full"
               />
               <div className="absolute -bottom-6 -left-6 bg-primary text-primary-foreground p-6 rounded-lg shadow-xl">
-                <div className="text-4xl font-bold">25+</div>
-                <div className="text-sm">Years of Excellence</div>
+                <div className="text-4xl font-bold">4 Acre</div>
+                <div className="text-sm">Green Campus</div>
               </div>
             </div>
           </div>

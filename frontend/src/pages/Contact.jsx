@@ -85,9 +85,12 @@ export const Contact = () => {
                   </div>
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <a href={`tel:${schoolInfo.phone}`} className="text-muted-foreground hover:text-primary transition-colors">
+                <CardContent className="space-y-2">
+                  <a href={`tel:${schoolInfo.phone}`} className="text-muted-foreground hover:text-primary transition-colors block">
                     {schoolInfo.phone}
+                  </a>
+                  <a href={`tel:${schoolInfo.phone2}`} className="text-muted-foreground hover:text-primary transition-colors block">
+                    {schoolInfo.phone2}
                   </a>
                 </CardContent>
               </Card>
@@ -99,10 +102,31 @@ export const Contact = () => {
                   </div>
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <a href={`mailto:${schoolInfo.email}`} className="text-muted-foreground hover:text-primary transition-colors">
-                    {schoolInfo.email}
-                  </a>
+                <CardContent className="space-y-2 text-sm">
+                  <div>
+                    <div className="font-semibold text-foreground mb-1">General Queries:</div>
+                    <a href={`mailto:${schoolInfo.email}`} className="text-muted-foreground hover:text-primary transition-colors">
+                      {schoolInfo.email}
+                    </a>
+                  </div>
+                  <div>
+                    <div className="font-semibold text-foreground mb-1">Admin/Transport:</div>
+                    <a href={`mailto:${schoolInfo.emailAdmin}`} className="text-muted-foreground hover:text-primary transition-colors">
+                      {schoolInfo.emailAdmin}
+                    </a>
+                  </div>
+                  <div>
+                    <div className="font-semibold text-foreground mb-1">Fee Related:</div>
+                    <a href={`mailto:${schoolInfo.emailAccounts}`} className="text-muted-foreground hover:text-primary transition-colors">
+                      {schoolInfo.emailAccounts}
+                    </a>
+                  </div>
+                  <div>
+                    <div className="font-semibold text-foreground mb-1">Career:</div>
+                    <a href={`mailto:${schoolInfo.emailCareer}`} className="text-muted-foreground hover:text-primary transition-colors">
+                      {schoolInfo.emailCareer}
+                    </a>
+                  </div>
                 </CardContent>
               </Card>
 
@@ -115,9 +139,12 @@ export const Contact = () => {
                 </CardHeader>
                 <CardContent>
                   <div className="text-muted-foreground space-y-1">
-                    <p>Monday - Friday: 8:00 AM - 4:00 PM</p>
-                    <p>Saturday: 8:00 AM - 1:00 PM</p>
-                    <p>Sunday: Closed</p>
+                    <p><strong>Monday - Friday:</strong> 8:00 AM - 4:00 PM</p>
+                    <p><strong>Saturday:</strong> 8:00 AM - 1:00 PM</p>
+                    <p><strong>Sunday:</strong> Closed</p>
+                    <p className="text-xs mt-3 text-primary">
+                      Academic Session: April - March
+                    </p>
                   </div>
                 </CardContent>
               </Card>

@@ -36,6 +36,10 @@ export const Header = () => {
                 <Phone className="h-4 w-4" />
                 <span className="hidden sm:inline">{schoolInfo.phone}</span>
               </a>
+              <a href={`tel:${schoolInfo.phone2}`} className="flex items-center gap-2 hover:text-primary transition-colors">
+                <Phone className="h-4 w-4" />
+                <span className="hidden lg:inline">{schoolInfo.phone2}</span>
+              </a>
               <a href={`mailto:${schoolInfo.email}`} className="flex items-center gap-2 hover:text-primary transition-colors">
                 <Mail className="h-4 w-4" />
                 <span className="hidden md:inline">{schoolInfo.email}</span>
@@ -66,7 +70,7 @@ export const Header = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3">
               <div className="h-14 w-14 bg-primary rounded-full flex items-center justify-center text-white font-bold text-xl">
-                GV
+                DWPS
               </div>
               <div>
                 <h1 className="text-xl font-bold text-foreground">{schoolInfo.name}</h1>

@@ -136,20 +136,20 @@ export const Home = () => {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
             <div>
-              <div className="text-5xl font-bold mb-2">25+</div>
-              <div className="text-lg opacity-90">Years of Excellence</div>
+              <div className="text-5xl font-bold mb-2">4</div>
+              <div className="text-lg opacity-90">Acre Green Campus</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">2000+</div>
-              <div className="text-lg opacity-90">Happy Students</div>
+              <div className="text-5xl font-bold mb-2">45th</div>
+              <div className="text-lg opacity-90">DWPS Campus in India</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">100+</div>
-              <div className="text-lg opacity-90">Expert Faculty</div>
+              <div className="text-5xl font-bold mb-2">100%</div>
+              <div className="text-lg opacity-90">Scholarship Available</div>
             </div>
             <div>
-              <div className="text-5xl font-bold mb-2">98%</div>
-              <div className="text-lg opacity-90">Success Rate</div>
+              <div className="text-5xl font-bold mb-2">N-XII</div>
+              <div className="text-lg opacity-90">CBSE Affiliation</div>
             </div>
           </div>
         </div>

@@ -1,7 +1,7 @@
-# School Website - Product Requirements Document
+# Delhi World Public School Kolkata - Website Product Requirements Document
 
 ## Original Problem Statement
-Create a comprehensive website for a school with the following main pages:
+Create a comprehensive website for Delhi World Public School Kolkata with the following main pages:
 - Home
 - About School
 - Vision & Mission
@@ -21,132 +21,127 @@ Create a comprehensive website for a school with the following main pages:
 - Professional appearance for parents, engaging for students
 - Reference: https://www.dwpskolkata.in/
 
-**Key Feature:** "Admission Open 2026-27" banner prominently displayed
+**Key Feature:** "Admission Open 2026-27" banner with 100% Scholarship & No Admission Fee
+
+## School Information (Real Data)
+**Name:** Delhi World Public School Kolkata  
+**Affiliation:** CBSE (2430443)  
+**Classes:** Nursery to Class XII  
+**Campus:** 4 Acre Green Campus  
+**Address:** 217, Vivekananda Sarani, Narendrapur, Kolkata - 700150  
+
+**Contact:**
+- Phone: +91 9007175757, +91 9007175750
+- General: info@dwpskolkata.in
+- Admin/Transport: admin@dwpskolkata.in
+- Accounts: accounts@dwpskolkata.in
+- Career: career@dwpskolkata.in
+
+**Social Media:**
+- Facebook: https://www.facebook.com/DWPSKolkata
+- Instagram: https://www.instagram.com/dwpskolkata/
+- YouTube: https://www.youtube.com/@delhiworldpublicschoolkolkata
+- Twitter: https://twitter.com/dwpskolkata
 
 ## Architecture & Tech Stack
 - **Frontend:** React with React Router
 - **UI Components:** Shadcn UI components
 - **Styling:** Tailwind CSS with custom green theme
-- **Mock Data:** mock.js file for demonstration
+- **Data:** Real DWPS Kolkata information in mock.js
 - **Icons:** Lucide React
 - **Notifications:** Sonner toast library
 
-## User Personas
-1. **Parents:** Looking for quality education, want to see facilities, academics, admission process
-2. **Students:** Interested in activities, facilities, gallery
-3. **Staff/Teachers:** Career opportunities
-4. **General Public:** Contact information, news and events
-
-## Core Requirements (Static)
-1. Responsive design for all devices
-2. Clean navigation with dropdown menus
-3. Green color theme (HSL: 142 76% 36%)
-4. Professional imagery
-5. Contact forms with local storage (demo)
-6. Modern, accessible UI components
+## Core Unique Features (DWPS Highlights)
+1. **4 Acre Green Campus** - Spacious, safe environment
+2. **Swimming Pool & Sports Academy** - Professional coaching in Football, Cricket, Swimming
+3. **STEM AI & Robotics Lab** - Modern technology learning
+4. **Air-Conditioned Smart Classrooms** - Digital boards, interactive learning
+5. **Performing Arts Programs** - Dance, Music, Theatre, Art
+6. **GPS Enabled Transport** - CCTV, female support staff, trained drivers
+7. **100% Scholarship Available** - No admission fee
+8. **45th DWPS Campus** - Part of Delhi World Foundation network
 
 ## What's Been Implemented (December 2025)
 
-### Phase 1: Frontend with Mock Data ✓
+### Phase 1: Complete Frontend with Real DWPS Data ✓
 **Date:** December 2025
 
-#### Completed Components:
-1. **Header Component**
-   - Admission banner (green background)
-   - Top bar with contact info and social media links
-   - Logo and school name
-   - Desktop navigation with dropdown for About section
-   - Mobile responsive menu
-   - Active route highlighting
-
-2. **Footer Component**
-   - School information
-   - Quick links
-   - Contact details with icons
+#### School Information Updated:
+1. **Real School Data:**
+   - School name, affiliation, contact details
+   - Complete address and multiple contact emails
    - Social media links
-   - Copyright information
+   - Actual testimonials from parents (Ms Antara Gupta, Mr. K.K Bose, Dr. Sisir Mondal)
+   - Delhi World Foundation background
+   - 45th DWPS campus mention
 
-3. **Pages Implemented:**
-   - **Home:** Hero slider, Why Choose Us (6 cards), Quick Stats, Testimonials (3), Events preview (4), CTA section
-   - **About:** Introduction with image, Core Values (6 cards), Affiliation info, Campus tour CTA
-   - **Vision & Mission:** Vision and Mission cards, Core Objectives (4), Educational Philosophy
-   - **Management:** Chairman and Principal messages with photos and quotes
-   - **Academics:** 5 academic levels (Pre-Primary to Senior Secondary), Teaching methodology (6 cards), Special programs (4)
-   - **Admissions:** Hero section, Admission process (4 steps), Age criteria table, Required documents, Enquiry form
-   - **Facilities:** 6 main facilities with alternating image layout, Additional amenities (6), Safety & Security section
-   - **Activities:** Accordion-style activities by category (5 categories), Sports highlights, Cultural activities, Clubs
-   - **Gallery:** Photo gallery with category filters (All, Events, Sports, Academics, Infrastructure, Facilities), Video section placeholder
-   - **News & Events:** Latest news (4 items), Upcoming events calendar, Recent achievements (3)
-   - **Career:** Current openings (4 positions), Application form, Why Join Us section
-   - **Contact:** Contact information cards, Contact form, Map placeholder, Office hours
+2. **Unique Selling Points Highlighted:**
+   - 4 Acre Green Campus
+   - Swimming Pool & Sports Academy
+   - STEM AI & Robotics Lab
+   - Air-Conditioned Smart Classrooms
+   - Performing Arts Programs
+   - GPS Enabled Safe Transport
+   - 100% Scholarship with No Admission Fee
 
-4. **Design Features:**
-   - Green primary color (#16a34a / HSL: 142 76% 36%)
-   - Smooth animations and transitions
-   - Hover effects on cards and buttons
-   - Professional imagery from Unsplash/Pexels
-   - Clean spacing and typography
-   - Card-based layouts with consistent styling
+3. **Updated Content:**
+   - Hero slides with DWPS-specific messaging
+   - Why Choose DWPS section (6 unique features)
+   - Stats: 4 Acre Campus, 45th DWPS Campus, 100% Scholarship, N-XII CBSE
+   - Real parent testimonials
+   - Activities: Swimming, Football Academy, Cricket Academy, STEM programs
+   - Facilities: Robotics lab, Swimming pool, VR labs, Smart classrooms
+   - Academic programs including Abacus training
+   - Career openings: Swimming Coach, STEM Instructor, Sports Coach
 
-5. **Interactive Features (Frontend Only - Mock):**
-   - Hero image slider with auto-play
-   - Navigation dropdowns
-   - Mobile menu toggle
-   - Image hover effects
-   - Form submissions (stored in localStorage)
-   - Gallery category filtering
-   - Toast notifications for form submissions
-   - Accordion components for activities
+4. **All 12 Pages Completed:**
+   - **Home:** DWPS-specific hero, features, testimonials, stats
+   - **About:** Delhi World Foundation background, 4-acre campus
+   - **Vision & Mission:** Educational philosophy
+   - **Management:** DWF & Principal messages
+   - **Academics:** Pre-Primary to Class XII, special programs
+   - **Admissions:** 100% scholarship highlight, application forms
+   - **Facilities:** 6 major facilities including swimming pool, STEM lab
+   - **Activities:** Sports academy, STEM, performing arts, abacus
+   - **Gallery:** Photo gallery with categories
+   - **News & Events:** School updates and upcoming events
+   - **Career:** Teaching and coaching positions
+   - **Contact:** Multiple emails for different departments
 
-6. **Mock Data Structure:**
-   - School information
-   - Admission details
-   - Events and news
-   - Facilities and academics
-   - Testimonials and management
-   - Career openings
-   - Gallery items
+5. **Design Features:**
+   - Green primary color matching school branding
+   - Professional yet engaging design
+   - Real school imagery
+   - Prominent admission banner with scholarship info
+   - DWPS logo (text) in header
+   - Multiple contact options throughout
 
-## Prioritized Backlog
+## Next Action Items
+1. Replace stock photos with actual DWPS Kolkata campus photos
+2. Add school principal and management actual photos
+3. Add real event photos and achievements
+4. Integrate actual video content (campus tour, events)
+5. Add Google Maps integration with exact school location
+6. Optional: Backend for form processing and content management
+7. Optional: Student/Parent portal integration
+8. Optional: Online admission portal with document upload
 
-### P0 Features (Not Yet Implemented)
-- Backend API integration (optional)
-- Database for storing enquiries and applications
+## Future Enhancements (P1/P2)
 - Admin panel for content management
-- Actual video integration in gallery
-- Google Maps integration for contact page
-- Email notifications for form submissions
-
-### P1 Features (Nice to Have)
-- Student/Parent login portal
-- Online fee payment
-- Document upload for admissions
-- Photo/video upload to gallery
-- Newsletter subscription
-- Live chat support
-- Blog section
-
-### P2 Features (Future Enhancements)
+- Online fee payment integration
 - Virtual campus tour (360° view)
 - Student achievements showcase
 - Alumni section
-- E-learning portal integration
+- E-learning portal
 - Mobile app
-- Multi-language support
-
-## Next Tasks
-1. User may want to customize school name, colors, contact info
-2. Add actual school photos and content
-3. Implement backend if forms need to be processed
-4. Add Google Maps for location
-5. Integrate video content
-6. SEO optimization
-7. Performance optimization
+- Newsletter system
+- Live chat support
 
 ## Notes
-- All data is currently MOCK data stored in /app/frontend/src/mock.js
-- Forms save data to browser localStorage for demonstration
-- Images are from Unsplash/Pexels stock photo APIs
-- Design follows modern, minimalist principles with professional appearance
-- Green color scheme implemented throughout the site
+- Website now uses REAL Delhi World Public School Kolkata data
+- Forms currently save to browser localStorage (demo mode)
+- Stock images used - should be replaced with actual school photos
+- All contact information, emails, and social media links are authentic
+- Design follows modern, professional standards suitable for educational institutions
 - Fully responsive and mobile-friendly
+- Green color scheme matches school branding

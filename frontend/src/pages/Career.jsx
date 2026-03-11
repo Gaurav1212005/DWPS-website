@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { careerOpenings } from '../mock';
+import { careerOpenings, schoolInfo } from '../mock';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../components/ui/card';
 import { Input } from '../components/ui/input';
@@ -264,8 +264,8 @@ export const Career = () => {
                   <div className="bg-secondary/50 p-4 rounded-lg">
                     <p className="text-sm text-muted-foreground">
                       <strong>Note:</strong> Please send your detailed resume and relevant certificates to{' '}
-                      <a href="mailto:careers@greenvalleyschool.edu" className="text-primary hover:underline">
-                        careers@greenvalleyschool.edu
+                      <a href={`mailto:${schoolInfo.emailCareer}`} className="text-primary hover:underline">
+                        {schoolInfo.emailCareer}
                       </a>
                       {' '}after submitting this form.
                     </p>
